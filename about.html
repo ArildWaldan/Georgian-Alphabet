@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Apprendre l'alphabet géorgien</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-brand">
+                <span class="georgian-logo">ქ</span>
+                <span class="brand-text">Géorgien</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="alphabet.html" class="nav-link">Alphabet</a>
+                <a href="about.html" class="nav-link active">À propos</a>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <div class="lesson-header">
+                <h1>À propos</h1>
+                <p class="section-subtitle">Une méthode moderne pour apprendre l'alphabet géorgien</p>
+            </div>
+
+            <section class="letters-intro" style="max-width: 800px; margin: 0 auto;">
+                <h2>Le projet</h2>
+                <p style="margin-bottom: 1.5rem; color: var(--gray-600); line-height: 1.8;">
+                    Cette application est une version modernisée et interactive pour apprendre l'alphabet géorgien (მხედრული - Mkhedruli).
+                    Contrairement aux méthodes traditionnelles où vous devez simplement reconnaître les lettres,
+                    ici vous êtes invité à <strong>écrire vous-même</strong> les mots en alphabet géorgien.
+                </p>
+
+                <h2 style="margin-top: 2rem;">La méthode</h2>
+                <p style="margin-bottom: 1.5rem; color: var(--gray-600); line-height: 1.8;">
+                    Chaque leçon introduit de nouvelles lettres avec leur prononciation, puis vous propose des exercices
+                    où vous devez taper les mots en géorgien à partir de leur translittération latine.
+                    Un clavier virtuel avec les lettres apprises vous aide à saisir les caractères géorgiens.
+                </p>
+
+                <h2 style="margin-top: 2rem;">L'alphabet géorgien</h2>
+                <p style="margin-bottom: 1.5rem; color: var(--gray-600); line-height: 1.8;">
+                    L'alphabet géorgien compte 33 lettres. C'est un alphabet phonétique où chaque lettre correspond
+                    à un seul son. Il n'y a pas de majuscules ni de minuscules. L'écriture se fait de gauche à droite.
+                </p>
+                <p style="color: var(--gray-600); line-height: 1.8;">
+                    Le géorgien est la langue officielle de la Géorgie, parlée par environ 4 millions de personnes.
+                    Son alphabet unique est classé au patrimoine culturel immatériel de l'UNESCO.
+                </p>
+
+                <h2 style="margin-top: 2rem;">Fonctionnalités</h2>
+                <ul style="color: var(--gray-600); line-height: 2; margin-left: 1.5rem;">
+                    <li><strong>11 leçons progressives</strong> couvrant les 33 lettres</li>
+                    <li><strong>Exercices interactifs</strong> avec feedback instantané</li>
+                    <li><strong>Clavier virtuel</strong> adapté à chaque leçon</li>
+                    <li><strong>Suivi de progression</strong> sauvegardé localement</li>
+                    <li><strong>Design moderne</strong> et responsive</li>
+                </ul>
+
+                <div style="margin-top: 3rem; text-align: center;">
+                    <a href="lesson.html?lesson=1" class="btn btn-primary btn-large">
+                        Commencer l'apprentissage
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Apprendre l'alphabet géorgien — Une expérience d'apprentissage moderne</p>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

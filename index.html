@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apprendre l'alphabet géorgien</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="georgian-logo">ქ</span>
+                <span class="brand-text">Géorgien</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="alphabet.html" class="nav-link">Alphabet</a>
+                <a href="about.html" class="nav-link">À propos</a>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Apprenez l'alphabet
+                        <span class="gradient-text">géorgien</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Maîtrisez les 33 lettres de l'alphabet géorgien à travers 11 leçons interactives.
+                        Écrivez en géorgien dès la première leçon.
+                    </p>
+                    <a href="lesson.html?lesson=1" class="btn btn-primary btn-large">
+                        Commencer l'apprentissage
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-letters">
+                        <span class="float-letter" style="--delay: 0s; --x: 20%; --y: 10%;">ა</span>
+                        <span class="float-letter" style="--delay: 0.5s; --x: 70%; --y: 20%;">ბ</span>
+                        <span class="float-letter" style="--delay: 1s; --x: 40%; --y: 60%;">გ</span>
+                        <span class="float-letter" style="--delay: 1.5s; --x: 80%; --y: 70%;">დ</span>
+                        <span class="float-letter" style="--delay: 2s; --x: 10%; --y: 50%;">ე</span>
+                        <span class="float-letter" style="--delay: 2.5s; --x: 60%; --y: 40%;">ვ</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lessons-section">
+                <h2 class="section-title">Les 11 leçons</h2>
+                <p class="section-subtitle">Progressez étape par étape pour maîtriser l'alphabet complet</p>
+
+                <div class="lessons-grid" id="lessons-grid">
+                    <!-- Lessons will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <section class="features-section">
+                <h2 class="section-title">Pourquoi cette méthode ?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                            </svg>
+                        </div>
+                        <h3>Apprentissage actif</h3>
+                        <p>Écrivez vous-même les mots géorgiens plutôt que de simplement les lire.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3>Feedback instantané</h3>
+                        <p>Vérifiez immédiatement vos réponses avec des indications visuelles claires.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3>Progression rapide</h3>
+                        <p>11 leçons structurées pour maîtriser les 33 lettres efficacement.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Apprendre l'alphabet géorgien — Une expérience d'apprentissage moderne</p>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
